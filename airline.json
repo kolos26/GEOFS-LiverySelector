@@ -1661,7 +1661,15 @@
         },
         "A349_267286_6060": {
             "name": "* Airbus a340-900neo *",
-            "liveries": [],
+            "liveries": [
+  {
+    "name": "Emirates",
+    "texture": [
+      "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/airbus_a340-300/Emirates%20A340-300.webp"
+    ],
+    "credits": "luca b"
+  }
+],
             "labels": [
                 "Texture"
             ],
