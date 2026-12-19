@@ -85542,6 +85542,43 @@
             "acid": "6012",
             "name": "Airbus a330-300"
         },
+        "a320": {
+            "index": [
+                "texture"
+            ],
+            "parts": [
+                0
+            ],
+            "mp": "disabled",
+            "liveries": [
+                {
+                    "name": "Air India (new design)",
+                    "texture": [
+                        "/models/aircraft/premium/a320/texture_1.jpg"
+                    ],
+                    "credits": "GeoFS"
+                },
+                {
+                    "name": "Lufthansa (new design)",
+                    "texture": [
+                        "/models/aircraft/premium/a320/texture_2.jpg"
+                    ],
+                    "credits": "GeoFS"
+                }
+            ],
+            "labels": {
+                "Texture": [
+                    0
+                ]
+            },
+            "defshader": [
+                ""
+            ],
+            "logo": true,
+            "thumb": false,
+            "acid": "33",
+            "name": "Airbus a320neo"
+        },
         "WK2 testbed_267286_2783": {
             "index": [
                 0
