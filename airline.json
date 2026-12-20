@@ -153,6 +153,46 @@
                 ""
             ]
         },
+        "aIRBUS A330-200 (samu12pp)_1388057_6098": {
+            "name": "Airbus A330-200 GE",
+            "liveries": [],
+            "labels": [
+                "Fuselage",
+                "Wings",
+                "Engine and cargo",
+                "Engine",
+                "Pylon",
+                "Spoilers"
+            ],
+            "defshader": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        },
+        "aIRBUS A330-232 (samu12pp) _1388057_6133": {
+            "name": "Airbus A330-232 PW",
+            "liveries": [],
+            "labels": [
+                "Fuselage",
+                "Wings",
+                "Engine and cargo",
+                "Engine",
+                "Pylon",
+                "Spoilers"
+            ],
+            "defshader": [
+                "",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        },
         "Airbus A330-300_781290_6012": {
             "name": "Airbus a330-300",
             "liveries": [],
@@ -1149,6 +1189,16 @@
         },
         "f27_267286_6214": {
             "name": "Fokker F-27 Friendship",
+            "liveries": [],
+            "labels": [
+                "Texture"
+            ],
+            "defshader": [
+                ""
+            ]
+        },
+        "F-100_1388057_6346": {
+            "name": "Fokker F100",
             "liveries": [],
             "labels": [
                 "Texture"
