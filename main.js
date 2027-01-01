@@ -2,7 +2,7 @@
 const githubRepo = 'https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/main';
 let jsDelivr = 'https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main';
 const noCommit = jsDelivr;
-const version = '3.6.3';
+const version = '3.7.0';
 
 const liveryobj = {};
 const mpLiveryIds = {};
@@ -376,7 +376,7 @@ function combosEqual(a, b) {
 function listLiveries() {
     const livList = $('#liverylist').html('');
     const tempFrag = document.createDocumentFragment()
-    , thumbsDir = noCommit + '/thumbs'
+    , thumbsDir = noCommit + '/thumbs/' + getACPath()
     , acftId = getACPath()
     , airplane = getCurrentAircraft(); // chained variable declarations
     $('#listDiv').attr('data-ac', acftId); // tells us which aircraft's liveries are loaded
@@ -385,8 +385,8 @@ function listLiveries() {
         if (e.disabled) continue;
         const listItem = $('<li/>', {id: [airplane.acid, e.name, 'button'].join('_'), class: 'livery-list-item', "data-idx": i});
         listItem.append($('<span/>').text(e.name));
-        listItem.toggleClass('offi', airplane.acid <= 102).toggleClass("geofs-visible", !geofs.preferences.liveryPotato); // if param2 is true, it'll add 'offi', if not, it will remove 'offi'
-        airplane.acid <= 102 && listItem.append($('<img/>', {loading: 'lazy', src: [thumbsDir, airplane.acid, airplane.acid + '-' + e.idx + '.webp'].join('/')}));
+        listItem.toggleClass('offi', airplane.thumb).toggleClass("geofs-visible", (!geofs.preferences.liveryPotato)); // if param2 is true, it'll add 'offi', if not, it will remove 'offi'
+        airplane.thumb && listItem.append($('<img/>', {loading: 'lazy', src: [thumbsDir, e.thumb].join('/')}));
         e.credits && e.credits.length && $('<small/>').text(`by ${e.credits}`).appendTo(listItem);
         $('<i/>', { id: airplane.acid + "_" + e.name, 'data-ac': acftId, 'data-name': e.name }).appendTo(listItem);
         listItem.appendTo(tempFrag);
@@ -1217,6 +1217,10 @@ function generateListHTML() {
             </div>
         </div>
         <div style="width: 100%; padding-left: 5px;margin-top: 10px;">
+            <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect" for="livery-thumbnails" id="livery-potato-mode-label">
+                <input type="checkbox" id="livery-thumbnails" class="mdl-switch__input" data-gespref="geofs.preferences.liveryThumbs">
+                <span class="mdl-switch__label">Enable Thumbnails</span>
+            </label>
             <label class="mdl-switch mdl-js-switch mdl-js-ripple-effect" for="livery-potato-mode" id="livery-potato-mode-label">
                 <input type="checkbox" id="livery-potato-mode" class="mdl-switch__input" data-gespref="geofs.preferences.liveryPotato">
                 <span class="mdl-switch__label">Potato mode</span>
@@ -1281,5 +1285,6 @@ window.LiverySelector = {
     setInstanceId,
     togglePanel,
     log,
-    potatoSearch
+    potatoSearch,
+    getACPath
 };
