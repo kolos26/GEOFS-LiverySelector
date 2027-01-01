@@ -1,0 +1,143 @@
+{
+    "cub": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.6);geofs.camera.setPosition(-1, 0, 0.5);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "cessna_172": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-1, 0, 0.5);geofs.camera.setRotation(220, 8, 0);"
+    },
+    "alphajet_paf": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.8);geofs.camera.setPosition(0, 0, 0.25);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "737_700": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-2, 0, 2);geofs.camera.setRotation(220, 15, 0);"
+    },
+    "phenom_100": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(0, 0, 0.5);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "dhc6": {
+        "setup": "geofs.aircraft.instance.parts.prop_left.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur_left.animations[1].type = 'hide';geofs.aircraft.instance.parts.prop_right.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur_right.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.8);geofs.camera.setPosition(-2, 0, .5);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "f16": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(0.5, 0, 0.5);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "pitts": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-0.25, 0, 0);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "ec135": {
+        "setup": "geofs.aircraft.instance.parts.mainrotor_1.animations[1].type = 'show';geofs.aircraft.instance.parts.mainrotor_2.animations[1].type = 'show';geofs.aircraft.instance.parts.mainrotor_3.animations[1].type = 'show';geofs.aircraft.instance.parts.mainrotor_4.animations[1].type = 'show';geofs.aircraft.instance.parts.bladeblur1.animations[1].type = 'hide';geofs.aircraft.instance.parts.bladeblur2.animations[1].type = 'hide';geofs.aircraft.instance.parts.bladeblur3.animations[1].type = 'hide';geofs.aircraft.instance.parts.bladeblur4.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-0.25, 0, 0);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "a380": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-7, 0, 2);geofs.camera.setRotation(220, 15, 0);geofs.camera.definitions[geofs.camera.currentModeName].distance=90;"
+    },
+    "silent2": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-1, 0, 0);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "pc7": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[0].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-1, 0, 0.5);geofs.camera.setRotation(220, 8, 0);"
+    },
+    "dhc2": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-1.5, 0, 0);geofs.camera.setRotation(220, 9, 0);"
+    },
+    "cricri": {
+        "setup": "geofs.aircraft.instance.parts.propLeft.animations[0].type = 'show';geofs.aircraft.instance.parts.propblurLeft.animations[1].type = 'hide';geofs.aircraft.instance.parts.propRight.animations[0].type = 'show';geofs.aircraft.instance.parts.propblurRight.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.6);geofs.camera.setPosition(-0.25, 0, 0.25);geofs.camera.setRotation(220, 18, 0);"
+    },
+    "p38": {
+        "setup": "geofs.aircraft.instance.parts.propLeft.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur_left.animations[1].type = 'hide';geofs.aircraft.instance.parts.propRight.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur_right.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-2, 0, 0);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "dc3": {
+        "setup": "geofs.aircraft.instance.parts.prop1.animations[1].type = 'show';geofs.aircraft.instance.parts.propblurLeft.animations[1].type = 'hide';geofs.aircraft.instance.parts.prop2.animations[1].type = 'show';geofs.aircraft.instance.parts.propblurRight.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.8);geofs.camera.setPosition(-4, 0, 0);geofs.camera.setRotation(220, 12, 0);"
+    },
+    "su35": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.85);geofs.camera.setPosition(1.5, 0, -0.5);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "concorde": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.2);geofs.camera.setPosition(5, 0, 0);geofs.camera.setRotation(220, 10, 0);geofs.camera.definitions[geofs.camera.currentModeName].distance=240;"
+    },
+    "zlin": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.6);geofs.camera.setPosition(-0.5, 0, 0);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "cessna": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-0.5, 0, 0);geofs.camera.setRotation(220, 14, 0);"
+    },
+    "pa28": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.6);geofs.camera.setPosition(-1, 0, 0);geofs.camera.setRotation(220, 15, 0);"
+    },
+    "a350": {
+        "setup": "geofs.aircraft.instance.parts.fanLeft.animations[0].type = 'show';geofs.aircraft.instance.parts.spinningFanLeft.animations[0].lt = 100000;geofs.aircraft.instance.parts.fanRight.animations[0].type = 'show';geofs.aircraft.instance.parts.spinningFanRight.animations[0].lt = 100000;",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-3, 0, 0);geofs.camera.setRotation(210, 10, 0);"
+    },
+    "777_300": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-2, 0, 1);geofs.camera.setRotation(210, 10, 0);geofs.camera.definitions[geofs.camera.currentModeName].distance=80;"
+    },
+    "AN140": {
+        "setup": "geofs.aircraft.instance.parts.propleft.animations[1].type = 'show';geofs.aircraft.instance.parts.propblurleft.animations[1].type = 'hide';geofs.aircraft.instance.parts.propright.animations[1].type = 'show';geofs.aircraft.instance.parts.propblurright.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-2, 0, 1);geofs.camera.setRotation(220, 5, 0);"
+    },
+    "fa18": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(1, 0, 0.5);geofs.camera.setRotation(215, 10, 0);"
+    },
+    "b55": {
+        "setup": "geofs.aircraft.instance.parts.propLeft.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur_left.animations[1].type = 'hide';geofs.aircraft.instance.parts.propRight.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur_right.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(0.7);geofs.camera.setPosition(-1, 0, 0);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "rafale": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.8);geofs.camera.setPosition(1, 0, 0.5);geofs.camera.setRotation(220, 10, 0);"
+    },
+    "potez25": {
+        "setup": "geofs.aircraft.instance.parts.prop.animations[1].type = 'show';geofs.aircraft.instance.parts.propblur.animations[1].type = 'hide';",
+        "camera": "geofs.camera.setFOV(1.0);geofs.camera.setPosition(-1.5, 0, 0);geofs.camera.setRotation(220, 15, 0);"
+    },
+    "sportstar": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.6);geofs.camera.setPosition(-1, 0, 0);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "jantar": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-1.5, 0, 0);geofs.camera.setRotation(220, 15, 0);"
+    },
+    "paraglider": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(-1, 0, 4);geofs.camera.setRotation(220, 5, 0);"
+    },
+    "majortom": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.8);geofs.camera.setPosition(0, 0, -0.25);geofs.camera.setRotation(220, 25, 0);"
+    },
+    "hughes": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.8);geofs.camera.setPosition(0, 0, -0.25);geofs.camera.setRotation(220, 25, 0);"
+    },
+    "goat": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(0, 0, 0.5);geofs.camera.setRotation(220, 20, 0);"
+    },
+    "2cv": {
+        "setup": "",
+        "camera": "geofs.camera.setFOV(0.9);geofs.camera.setPosition(0.5, 0, 0);geofs.camera.setRotation(220, 25, 0);",
+        "idx": 13
+    }
+}
